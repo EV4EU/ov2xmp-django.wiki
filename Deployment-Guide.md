@@ -19,7 +19,7 @@ All the above microservices utilise the same source code of Django. The services
 1. Clone the project (skip this step if you have already cloned `ov2xmp-django` as git submodule of `ov2xmp`)
 
     ```shell
-    git clone https://gitlab.trsc-ppc.gr/ev4eu/ov2xmp/ov2xmp-django/
+    git clone https://github.com/EV4EU/ov2xmp-django/
     ```
 
 2. Inside the `ov2xmp-django` folder, create a Python virtual environment:
@@ -84,12 +84,6 @@ All the above microservices utilise the same source code of Django. The services
     source ./venv/bin/activate
     (venv) export $(xargs <.env-local)
     (venv) sanic csms:app --host=0.0.0.0 --port=9000 --reload
-    ```
-
-    Alternatively, if you need to record the CSMS logs to a file, issue the following instead:
-
-    ```sh
-    (venv) sanic csms:app --host=0.0.0.0 --port=9000 --reload 2>&1 | tee ./logs/central_system_output-3.log
     ```
 
     Detach from the tmux session, by pressing `CTRL + B` and `D`.
