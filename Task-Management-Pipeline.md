@@ -2,6 +2,8 @@
 
 In summary, in order for someone to initiate a synchronous request to the O-V2X-MP for an underlying EVCS (i.e., if `sync` is set to `true`):
 
+<img width="564" height="459" alt="image" src="https://github.com/user-attachments/assets/21f4acfe-50c3-431e-bfc9-ce8f198867d1" />
+
 ```plantuml
 @startuml
 actor user as "User app"
@@ -24,6 +26,8 @@ deactivate user
 ```
 
 In case of an asynchronous request (i.e., if `sync` is set to the default value (`false`):
+
+<img width="635" height="603" alt="image" src="https://github.com/user-attachments/assets/870b0a37-2689-4bf4-99aa-340cd5fdc684" />
 
 ```plantuml
 @startuml
